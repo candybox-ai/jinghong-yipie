@@ -67,4 +67,4 @@
 ## 版权与署名
 
 - 背景音乐：《Monkeys Spinning Monkeys》· Kevin MacLeod · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- 游戏本体代码与美术（代码绘制）为本项目原创。
+- 游戏本体代码与美术（代码绘制）为本项目原创，按 [MIT License](LICENSE) 开源；背景音乐素材不受该许可证约束，沿用其自身 CC BY 4.0 授权。
